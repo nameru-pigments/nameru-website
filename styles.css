@@ -207,6 +207,46 @@ body {
     letter-spacing: 0.05em;
 }
 
+/* --- Social Button --- */
+.instagram-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: var(--space-lg);
+    padding: 0.75rem 1.75rem;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    color: var(--copper);
+    text-decoration: none;
+    border: 1px solid rgba(139, 94, 60, 0.25);
+    border-radius: 40px;
+    background-color: rgba(253, 250, 247, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 12px rgba(139, 94, 60, 0.04);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.instagram-btn:hover {
+    color: var(--warm-white);
+    background-color: var(--copper);
+    border-color: var(--copper);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(139, 94, 60, 0.25);
+}
+
+.instagram-icon {
+    width: 18px;
+    height: 18px;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.instagram-btn:hover .instagram-icon {
+    transform: rotate(12deg) scale(1.1);
+}
+
 /* --- Responsive --- */
 @media (max-width: 480px) {
     .logo-container {
@@ -221,5 +261,11 @@ body {
     .mandala-bg svg {
         width: 120vmin;
         height: 120vmin;
+    }
+
+    .instagram-btn {
+        margin-top: var(--space-md);
+        padding: 0.6rem 1.4rem;
+        font-size: 0.8rem;
     }
 }
